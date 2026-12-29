@@ -1,0 +1,43 @@
+# Core data science
+numpy>=1.26,<2.1
+pandas>=2.1,<2.3
+scipy>=1.11,<1.14
+scikit-learn>=1.4,<1.7
+imbalanced-learn>=0.12,<0.14
+matplotlib>=3.8,<3.10
+seaborn>=0.13.2,<0.14
+joblib>=1.3
+
+# Modeling / explainability
+xgboost>=2.0,<3.0
+shap>=0.45,<0.50
+numba>=0.59,<0.61
+llvmlite>=0.42,<0.44
+
+# App
+streamlit>=1.35,<1.51
+
+# Notebooks
+jupyter>=1.0
+ipykernel>=6.29
+notebook>=7.2
+jupyterlab>=4.2
+
+# Utilities
+pyarrow>=14
+pillow>=10
+tqdm>=4.66
+requests>=2.31
+python-dateutil>=2.9
+pytz>=2024.1
+PyYAML>=6.0
+packaging>=24
+typing_extensions>=4.10
+
+
+fastapi
+uvicorn[standard]
+pandas
+scikit-learn
+joblib
+pydantic

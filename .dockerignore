@@ -1,0 +1,9 @@
+venv/
+venv12/
+__pycache__/
+.ipynb_checkpoints/
+.git/
+*.ipynb
+*.csv
+*.xlsx
+.env
